@@ -1,0 +1,318 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -------------------------------------------
+   SANS TACTIC FONT FAMILY REGISTRATION
+   ------------------------------------------- */
+@font-face {
+  font-family: 'Sans Tactic';
+  src: url('/fonts/TacticSans-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sans Tactic';
+  src: url('/fonts/TacticSans-Ultra.otf') format('opentype');
+  font-weight: 800;
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sans Tactic';
+  src: url('/fonts/TacticSans-Italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sans Tactic';
+  src: url('/fonts/TacticSans-MediumItalic.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sans Tactic';
+  src: url('/fonts/TacticSans-BoldItalic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Alias: Tactic Sans */
+@font-face {
+  font-family: 'Tactic Sans';
+  src: url('/fonts/TacticSans-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Tactic Sans';
+  src: url('/fonts/TacticSans-Italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  
+  html, body {
+    background-color: #000000;
+    color: #E5E5E5;
+    font-family: 'Sans Tactic', 'Tactic Sans', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* Headings: Sans Tactic Bold */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Sans Tactic', 'Tactic Sans', sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #E5E5E5;
+  }
+
+  /* Subheadings and supporting text default */
+  p, span.subtext {
+    font-family: 'Sans Tactic', 'Tactic Sans', sans-serif;
+    color: #A8A0A0;
+  }
+
+  /* Custom subtle dark red scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #000000;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #3a0606;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #5a0000;
+  }
+}
+
+/* -------------------------------------------
+   BLACK + BURGUNDY + DARK RED AXVYN THEME
+   Black: #000000 | Deep Burgundy: #180303 | Dark Red: #8B0000 | Rich Red: #B00000
+   Silver: #E5E5E5 | Muted Silver: #A8A0A0 | Warm Charcoal: #756B6B
+   ------------------------------------------- */
+
+/* Major Headings: Black-to-Dark-Red Gradient */
+.text-gradient-red {
+  background: linear-gradient(135deg, #d32020 0%, #b00000 35%, #8b0000 65%, #5a0000 90%, #150000 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-dark-red {
+  background: linear-gradient(180deg, #c41818 0%, #b00000 40%, #8b0000 75%, #5a0000 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-black-red {
+  background: linear-gradient(180deg, #b00000 0%, #8b0000 50%, #4a0000 90%, #120000 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-label {
+  background: linear-gradient(135deg, #c41818 0%, #8b0000 55%, #756B6B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Specific Typography Classes per requirement */
+.font-tactic-bold {
+  font-family: 'Sans Tactic', 'Tactic Sans', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.font-tactic-italic {
+  font-family: 'Sans Tactic', 'Tactic Sans', sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.font-tactic-bold-italic {
+  font-family: 'Sans Tactic', 'Tactic Sans', sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+/* Silver & Muted Text Utilities */
+.text-silver-100 {
+  color: #E5E5E5;
+}
+
+.text-silver-300 {
+  color: #A8A0A0;
+}
+
+.text-silver-500 {
+  color: #756B6B;
+}
+
+/* -------------------------------------------
+   PREMIUM CARD GRADIENTS & METALLIC GLASS
+   ------------------------------------------- */
+
+/* Primary Card: Black → Deep Burgundy */
+.card-primary {
+  background: linear-gradient(145deg, rgba(6, 4, 4, 0.94) 0%, rgba(22, 3, 3, 0.88) 55%, rgba(42, 6, 6, 0.82) 100%);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.08), inset 0 0 25px 0 rgba(100, 0, 0, 0.12), 0 18px 45px rgba(0, 0, 0, 0.9);
+  border: 1px solid rgba(139, 0, 0, 0.28);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Secondary Card: Charcoal → Dark Red */
+.card-secondary {
+  background: linear-gradient(145deg, rgba(13, 11, 11, 0.92) 0%, rgba(24, 7, 7, 0.86) 60%, rgba(40, 8, 8, 0.78) 100%);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.06), inset 0 0 20px 0 rgba(80, 0, 0, 0.1), 0 12px 35px rgba(0, 0, 0, 0.85);
+  border: 1px solid rgba(139, 0, 0, 0.22);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Interactive Card: Black → Rich Dark Red with Hover Illumination */
+.card-interactive {
+  background: linear-gradient(155deg, rgba(7, 5, 5, 0.95) 0%, rgba(24, 3, 3, 0.9) 55%, rgba(53, 7, 7, 0.82) 100%);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.08), inset 0 0 25px 0 rgba(100, 0, 0, 0.14), 0 15px 40px rgba(0, 0, 0, 0.9);
+  border: 1px solid rgba(139, 0, 0, 0.28);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.card-interactive:hover {
+  background: linear-gradient(155deg, rgba(14, 7, 7, 0.96) 0%, rgba(38, 6, 6, 0.92) 55%, rgba(70, 10, 10, 0.86) 100%);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.14), inset 0 0 35px 0 rgba(176, 0, 0, 0.22), 0 20px 50px rgba(139, 0, 0, 0.32);
+  border-color: rgba(176, 0, 0, 0.55);
+}
+
+/* Selected / Active Card: Stronger Red Glow */
+.card-selected {
+  background: linear-gradient(155deg, rgba(16, 4, 4, 0.96) 0%, rgba(45, 6, 6, 0.93) 50%, rgba(85, 10, 10, 0.88) 100%);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.16), inset 0 0 40px 0 rgba(176, 0, 0, 0.28), 0 0 40px rgba(139, 0, 0, 0.45);
+  border: 1.5px solid rgba(176, 0, 0, 0.7);
+}
+
+/* -------------------------------------------
+   PREMIUM BUTTON GRADIENTS
+   ------------------------------------------- */
+
+/* Primary Button: #3A0505 → #8B0000 with Inner Highlight and Depth */
+.btn-burgundy-red {
+  background: linear-gradient(135deg, #3A0505 0%, #5A0000 45%, #8B0000 100%);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.22), inset 0 -1px 0 0 rgba(0, 0, 0, 0.5), 0 6px 20px rgba(139, 0, 0, 0.35);
+  border: 1px solid rgba(176, 0, 0, 0.4);
+  color: #E5E5E5;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-burgundy-red:hover {
+  background: linear-gradient(135deg, #4A0707 0%, #700000 45%, #A30000 100%);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.3), inset 0 -1px 0 0 rgba(0, 0, 0, 0.6), 0 0 28px rgba(176, 0, 0, 0.55);
+  border-color: rgba(210, 25, 25, 0.65);
+  color: #FFFFFF;
+  transform: translateY(-1px);
+}
+
+.btn-burgundy-red:active {
+  transform: translateY(0px);
+  box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.6), 0 2px 10px rgba(139, 0, 0, 0.3);
+}
+
+/* Secondary Button: Charcoal / Dark Burgundy */
+.btn-secondary-dark {
+  background: linear-gradient(135deg, rgba(16, 12, 12, 0.9) 0%, rgba(28, 9, 9, 0.85) 60%, rgba(42, 11, 11, 0.8) 100%);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.08), 0 4px 15px rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(139, 0, 0, 0.3);
+  color: #A8A0A0;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-secondary-dark:hover {
+  background: linear-gradient(135deg, rgba(24, 16, 16, 0.95) 0%, rgba(42, 12, 12, 0.9) 60%, rgba(62, 14, 14, 0.85) 100%);
+  box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.14), 0 0 20px rgba(139, 0, 0, 0.35);
+  border-color: rgba(176, 0, 0, 0.5);
+  color: #E5E5E5;
+  transform: translateY(-1px);
+}
+
+/* Glass Panels with Dark Red Hairline Borders */
+.bg-glass-nav {
+  background: rgba(4, 2, 2, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(139, 0, 0, 0.22);
+}
+
+/* -------------------------------------------
+   KFX PRODUCTIONS FOOTER BRANDING GLOW
+   ------------------------------------------- */
+@keyframes kfxPulseGlow {
+  0%, 100% {
+    filter: drop-shadow(0 0 16px rgba(185, 28, 28, 0.4))
+            drop-shadow(0 0 32px rgba(220, 38, 38, 0.22))
+            drop-shadow(0 0 2px rgba(255, 255, 255, 0.18));
+  }
+  50% {
+    filter: drop-shadow(0 0 26px rgba(220, 38, 38, 0.65))
+            drop-shadow(0 0 52px rgba(185, 28, 28, 0.38))
+            drop-shadow(0 0 4px rgba(255, 255, 255, 0.32));
+  }
+}
+
+@keyframes kfxAmbientAura {
+  0%, 100% {
+    opacity: 0.55;
+    transform: translate(-50%, -50%) scale(0.96);
+  }
+  50% {
+    opacity: 0.85;
+    transform: translate(-50%, -50%) scale(1.04);
+  }
+}
+
+.kfx-logo-glow {
+  animation: kfxPulseGlow 5s ease-in-out infinite;
+  will-change: filter, transform;
+}
+
+.group:hover .kfx-logo-glow {
+  filter: drop-shadow(0 0 28px rgba(220, 38, 38, 0.75))
+          drop-shadow(0 0 60px rgba(185, 28, 28, 0.45))
+          drop-shadow(0 0 5px rgba(255, 255, 255, 0.4));
+}
+
+.kfx-ambient-aura {
+  animation: kfxAmbientAura 5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+

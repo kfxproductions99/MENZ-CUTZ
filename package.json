@@ -1,0 +1,24 @@
+{
+  "name": "menz-cutz-salon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MENZ CUTZ - Premium Men's Salon Website",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node dev-server.js",
+    "dev": "node dev-server.js",
+    "preview": "node dev-server.js"
+  },
+  "keywords": [
+    "barbershop",
+    "salon",
+    "menz-cutz",
+    "grooming",
+    "kfx-productions"
+  ],
+  "author": "KFX PRODUCTIONS",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
